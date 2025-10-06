@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'bootstrap';
+@use 'bootstrap-icons';
+
+$cor-principal: #1c00b8;
+$cor-secundaria: #6d2bc2;
+
+$cor-background-1: #0f0f0f;
+$cor-background-2: #be0059;
+
+section {
+  display: flex;
+
+  min-height: 100vh;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.app-background-secundario {
+  background-color: $cor-background-1;
+}
+
+.app-banner-text {
+  background: linear-gradient(90deg, rgba(164, 72, 255, .925), rgba(12, 47, 189, .925) 130%);
+  background-clip: text;
+  color: transparent;
+}
+
+.app-btn-principal {
+  background-color: $cor-principal;
+
+  &:hover {
+    background-color: #ff028d;
+  }
+}
+
+.app-bg-foto {
+  background: linear-gradient(90deg, rgba(164, 72, 255, .925), rgba(12, 47, 189, .925) 130%);
+  border-radius: 33% 67% 53% 47% / 66% 41% 59% 34%;
+  height: 25rem;
+  width: 25rem;
+  margin-right: 15rem;
+  overflow: hidden;
+}

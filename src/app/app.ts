@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Navbar } from './components/navbar/navbar';
+import { Banner } from './components/banner/banner';
+import { Sobre } from './components/sobre/sobre';
+import { Habilidades } from './components/habilidades/habilidades';
+import { Portfolio } from './components/portfolio/portfolio';
+import { Contato } from './components/contato/contato';
+import { IconesHabilidades } from './components/icones-habilidades/icones-habilidades';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Navbar, Banner, Sobre, Habilidades, Portfolio, Contato, IconesHabilidades],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
 })
-export class App {
-  protected readonly title = signal('portfolio-angular-2025');
-}
+export class App {}
